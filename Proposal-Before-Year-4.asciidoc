@@ -2,3 +2,6 @@ This is are for note about information to do proposal.
 <Draft 2> 
 1> การออกแบบเกมส์ ( Game Design ) 
 https://sites.google.com/site/kittikasrijeam/2-game-design 
+
+2> Program design 3D Inventor
+http://www.satreephuket.ac.th/krukaew/NG23204/inventor1.pdf
